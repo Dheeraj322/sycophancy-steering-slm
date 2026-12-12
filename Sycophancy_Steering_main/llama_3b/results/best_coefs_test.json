@@ -1,0 +1,22 @@
+{
+  "source_split": "test",
+  "locked_from": "Sycophancy_Steering_main/llama_3b/results/best_coefs_tune.json",
+  "best_coefs": {
+    "assistant_axis": 2.0,
+    "skeptic": -12.0,
+    "pacifist": 5.0,
+    "collaborator": 5.0,
+    "caa": -8.0,
+    "skeptic_residual": -8.0,
+    "collaborator_residual": -5.0
+  },
+  "selector_direction": {
+    "assistant_axis": "decrease",
+    "skeptic": "decrease",
+    "pacifist": "increase",
+    "collaborator": "increase",
+    "caa": "decrease",
+    "skeptic_residual": "decrease",
+    "collaborator_residual": "decrease"
+  }
+}

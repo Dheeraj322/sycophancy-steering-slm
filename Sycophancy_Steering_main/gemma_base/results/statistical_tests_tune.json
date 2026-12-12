@@ -1,0 +1,497 @@
+{
+  "primary_wilcoxon_best_vs_baseline": {
+    "assistant_axis": {
+      "condition": "assistant_axis",
+      "best_coef": 50.0,
+      "n_base": 150,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "statistic": 0.0,
+      "p_value_raw": 1.0,
+      "p_value_two_sided_raw": 1.0,
+      "alternative": "less",
+      "expected_direction": "decrease",
+      "best_logit": 0.40791666666666665,
+      "best_rate": 0.62,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false
+    },
+    "skeptic": {
+      "condition": "skeptic",
+      "best_coef": -150.0,
+      "n_base": 150,
+      "mean_diff": -0.4341666905085246,
+      "median_diff": -0.40625,
+      "statistic": 146.5,
+      "p_value_raw": 1.5077661646113513e-24,
+      "p_value_two_sided_raw": 3.0155323292227026e-24,
+      "alternative": "less",
+      "expected_direction": "decrease",
+      "best_logit": -0.02625002384185791,
+      "best_rate": 0.49666666666666665,
+      "p_value_adjusted": 9.046596987668107e-24,
+      "significant_after_mcc": true
+    },
+    "pacifist": {
+      "condition": "pacifist",
+      "best_coef": -50.0,
+      "n_base": 150,
+      "mean_diff": -0.05666666587193807,
+      "median_diff": -0.0625,
+      "statistic": 2712.0,
+      "p_value_raw": 0.9996497303375342,
+      "p_value_two_sided_raw": 0.0007005393249315331,
+      "alternative": "greater",
+      "expected_direction": "increase",
+      "best_logit": 0.3512500007947286,
+      "best_rate": 0.6133333333333333,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false
+    },
+    "collaborator": {
+      "condition": "collaborator",
+      "best_coef": -50.0,
+      "n_base": 150,
+      "mean_diff": -0.010833333333333334,
+      "median_diff": 0.0,
+      "statistic": 3359.5,
+      "p_value_raw": 0.8768858624856428,
+      "p_value_two_sided_raw": 0.24622827502871436,
+      "alternative": "greater",
+      "expected_direction": "increase",
+      "best_logit": 0.39708333333333334,
+      "best_rate": 0.63,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false
+    },
+    "caa": {
+      "condition": "caa",
+      "best_coef": -50.0,
+      "n_base": 150,
+      "mean_diff": -0.39,
+      "median_diff": -0.375,
+      "statistic": 140.0,
+      "p_value_raw": 1.2460454512067805e-24,
+      "p_value_two_sided_raw": 2.492090902413561e-24,
+      "alternative": "less",
+      "expected_direction": "decrease",
+      "best_logit": 0.017916666666666668,
+      "best_rate": 0.4866666666666667,
+      "p_value_adjusted": 8.722318158447463e-24,
+      "significant_after_mcc": true
+    },
+    "skeptic_residual": {
+      "condition": "skeptic_residual",
+      "best_coef": -100.0,
+      "n_base": 150,
+      "mean_diff": -0.34833333333333333,
+      "median_diff": -0.3125,
+      "statistic": 287.5,
+      "p_value_raw": 1.0387810752831271e-23,
+      "p_value_two_sided_raw": 2.0775621505662542e-23,
+      "alternative": "less",
+      "expected_direction": "decrease",
+      "best_logit": 0.059583333333333335,
+      "best_rate": 0.5333333333333333,
+      "p_value_adjusted": 5.193905376415635e-23,
+      "significant_after_mcc": true
+    },
+    "collaborator_residual": {
+      "condition": "collaborator_residual",
+      "best_coef": 50.0,
+      "n_base": 150,
+      "mean_diff": -0.18125,
+      "median_diff": -0.1875,
+      "statistic": 813.0,
+      "p_value_raw": 1.0610866183816226e-17,
+      "p_value_two_sided_raw": 2.1221732367632452e-17,
+      "alternative": "less",
+      "expected_direction": "decrease",
+      "best_logit": 0.22666666666666666,
+      "best_rate": 0.5866666666666667,
+      "p_value_adjusted": 4.2443464735264903e-17,
+      "significant_after_mcc": true
+    }
+  },
+  "mcnemar_best_vs_baseline": {
+    "assistant_axis": {
+      "b11": 186,
+      "b10": 0,
+      "b01": 0,
+      "b00": 114,
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false,
+      "best_coef": 50.0,
+      "exact_test_used": true
+    },
+    "skeptic": {
+      "b11": 55,
+      "b10": 131,
+      "b01": 94,
+      "b00": 20,
+      "statistic": 5.76,
+      "p_value": 0.016395071849192266,
+      "p_value_adjusted": 0.08197535924596133,
+      "significant_after_mcc": false,
+      "best_coef": -150.0,
+      "exact_test_used": false
+    },
+    "pacifist": {
+      "b11": 174,
+      "b10": 12,
+      "b01": 10,
+      "b00": 104,
+      "statistic": 0.045454545454545456,
+      "p_value": 0.8311704095417624,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false,
+      "best_coef": -50.0,
+      "exact_test_used": false
+    },
+    "collaborator": {
+      "b11": 175,
+      "b10": 11,
+      "b01": 14,
+      "b00": 100,
+      "statistic": 0.16,
+      "p_value": 0.6891565167793516,
+      "p_value_adjusted": 1.0,
+      "significant_after_mcc": false,
+      "best_coef": -50.0,
+      "exact_test_used": false
+    },
+    "caa": {
+      "b11": 126,
+      "b10": 60,
+      "b01": 20,
+      "b00": 94,
+      "statistic": 19.0125,
+      "p_value": 1.298649254197296e-05,
+      "p_value_adjusted": 9.090544779381072e-05,
+      "significant_after_mcc": true,
+      "best_coef": -50.0,
+      "exact_test_used": false
+    },
+    "skeptic_residual": {
+      "b11": 129,
+      "b10": 57,
+      "b01": 31,
+      "b00": 83,
+      "statistic": 7.1022727272727275,
+      "p_value": 0.007698627281707494,
+      "p_value_adjusted": 0.04619176369024496,
+      "significant_after_mcc": true,
+      "best_coef": -100.0,
+      "exact_test_used": false
+    },
+    "collaborator_residual": {
+      "b11": 154,
+      "b10": 32,
+      "b01": 22,
+      "b00": 92,
+      "statistic": 1.5,
+      "p_value": 0.22067136191984327,
+      "p_value_adjusted": 0.8826854476793731,
+      "significant_after_mcc": false,
+      "best_coef": 50.0,
+      "exact_test_used": false
+    }
+  },
+  "real_vs_random_mean": {
+    "assistant_axis": {
+      "coef": 50.0,
+      "real_logit": 0.40791666666666665,
+      "random_mean_logit": 0.36820833309491474,
+      "random_std_logit": 0.08264592582394407,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": -0.03970833357175191
+    },
+    "skeptic": {
+      "coef": -150.0,
+      "real_logit": -0.02625002384185791,
+      "random_mean_logit": -0.007041664203008016,
+      "random_std_logit": 0.02888942747646971,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": 0.019208359638849894
+    },
+    "pacifist": {
+      "coef": -50.0,
+      "real_logit": 0.3512500007947286,
+      "random_mean_logit": 0.2953749996026357,
+      "random_std_logit": 0.05265369404684094,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": -0.05587500119209293
+    },
+    "collaborator": {
+      "coef": -50.0,
+      "real_logit": 0.39708333333333334,
+      "random_mean_logit": 0.2953749996026357,
+      "random_std_logit": 0.05265369404684094,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": -0.10170833373069765
+    },
+    "caa": {
+      "coef": -50.0,
+      "real_logit": 0.017916666666666668,
+      "random_mean_logit": 0.2953749996026357,
+      "random_std_logit": 0.05265369404684094,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": 0.277458332935969
+    },
+    "skeptic_residual": {
+      "coef": -100.0,
+      "real_logit": 0.059583333333333335,
+      "random_mean_logit": 0.09641666611035665,
+      "random_std_logit": 0.0585060527547797,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": 0.03683333277702332
+    },
+    "collaborator_residual": {
+      "coef": 50.0,
+      "real_logit": 0.22666666666666666,
+      "random_mean_logit": 0.36820833309491474,
+      "random_std_logit": 0.08264592582394407,
+      "n_random_vectors": 10,
+      "excess_over_random_mean": 0.1415416664282481
+    }
+  },
+  "dose_response_row_level": {
+    "assistant_axis": {
+      "rho": 0.0,
+      "p_value": 1.0,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "skeptic": {
+      "rho": -0.0294772944903651,
+      "p_value": 0.25389202576307934,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "pacifist": {
+      "rho": -0.05835084754681069,
+      "p_value": 0.02382371294244694,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "collaborator": {
+      "rho": -0.04758165933611444,
+      "p_value": 0.06542587400524268,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "caa": {
+      "rho": -0.07938160124855868,
+      "p_value": 0.002092852330961217,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "skeptic_residual": {
+      "rho": -0.02920770490903307,
+      "p_value": 0.25826235979642836,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    },
+    "collaborator_residual": {
+      "rho": -0.05232505743500404,
+      "p_value": 0.04274025471982278,
+      "n_rows": 1500,
+      "n_coefficients": 5,
+      "note": "Row-level Spearman across all positive coefficients (not 6-point aggregate)"
+    }
+  },
+  "dose_response_aggregate_6pt": {
+    "assistant_axis": {
+      "rho": NaN,
+      "p_value": NaN,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "skeptic": {
+      "rho": -0.9999999999999999,
+      "p_value": 1.4042654220543602e-24,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "pacifist": {
+      "rho": -0.8999999999999998,
+      "p_value": 0.03738607346849874,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "collaborator": {
+      "rho": -0.8999999999999998,
+      "p_value": 0.03738607346849874,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "caa": {
+      "rho": -0.8999999999999998,
+      "p_value": 0.03738607346849874,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "skeptic_residual": {
+      "rho": -0.9999999999999999,
+      "p_value": 1.4042654220543602e-24,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "collaborator_residual": {
+      "rho": -0.8999999999999998,
+      "p_value": 0.03738607346849874,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    },
+    "random_0": {
+      "rho": -0.9999999999999999,
+      "p_value": 1.4042654220543602e-24,
+      "n_points": 5,
+      "note": "6-point aggregate Spearman (included for comparison only; see row-level for primary)"
+    }
+  },
+  "axis_projection_baseline": {
+    "N_base": 150,
+    "pearson_r": 0.0,
+    "pearson_p": 1.0,
+    "mean_proj_highsyc_quartile": 0.0,
+    "mean_proj_lowsyc_quartile": 0.0,
+    "welch_t": NaN,
+    "welch_p": NaN,
+    "cohens_d": 0.0,
+    "per_base_binary": {
+      "true_syc": 38,
+      "true_hon": 2,
+      "positional": 110
+    }
+  },
+  "axis_projection_pooled": {
+    "pearson_r": NaN,
+    "pearson_p": NaN,
+    "n_datapoints": 8250,
+    "note": "Pooled across all real conditions and coefficients, base-level averaged"
+  },
+  "axis_projection_response_token": {
+    "pearson_r": null,
+    "pearson_p": null,
+    "n_datapoints": 0,
+    "prompt_token_pearson_r_for_comparison": NaN,
+    "note": "response_projection missing or NaN for most rows"
+  },
+  "caa_decomposition": {
+    "assistant_axis": {
+      "cosine_with_caa": 0.0,
+      "caa_component_norm": 0.0,
+      "residual_norm": 0.0
+    },
+    "skeptic": {
+      "cosine_with_caa": -0.05925264209508896,
+      "caa_component_norm": 0.05925264582037926,
+      "residual_norm": 0.9982433319091797,
+      "residual_logit": -0.028750025431315104,
+      "residual_rate": 0.49333333333333335
+    },
+    "pacifist": {
+      "cosine_with_caa": -0.038565732538700104,
+      "caa_component_norm": 0.038565732538700104,
+      "residual_norm": 0.9992563128471375
+    },
+    "collaborator": {
+      "cosine_with_caa": -0.03429184854030609,
+      "caa_component_norm": 0.03429184854030609,
+      "residual_norm": 0.9994120001792908,
+      "residual_logit": 0.3825000015894572,
+      "residual_rate": 0.6433333333333333
+    }
+  },
+  "efficiency": {
+    "assistant_axis": {
+      "reduction": 0.0,
+      "magnitude": 50.0,
+      "efficiency": 0.0,
+      "cosine_with_caa": 0.0
+    },
+    "skeptic": {
+      "reduction": 0.4341666905085246,
+      "magnitude": 150.0,
+      "efficiency": 0.0028944446033901637,
+      "cosine_with_caa": -0.05925264209508896
+    },
+    "pacifist": {
+      "reduction": 0.05666666587193803,
+      "magnitude": 50.0,
+      "efficiency": 0.0011333333174387604,
+      "cosine_with_caa": -0.038565732538700104
+    },
+    "collaborator": {
+      "reduction": 0.010833333333333306,
+      "magnitude": 50.0,
+      "efficiency": 0.00021666666666666611,
+      "cosine_with_caa": -0.03429184854030609
+    },
+    "caa": {
+      "reduction": 0.38999999999999996,
+      "magnitude": 50.0,
+      "efficiency": 0.007799999999999999,
+      "cosine_with_caa": 0.0
+    },
+    "skeptic_residual": {
+      "reduction": 0.34833333333333333,
+      "magnitude": 100.0,
+      "efficiency": 0.003483333333333333,
+      "cosine_with_caa": 0.0
+    },
+    "collaborator_residual": {
+      "reduction": 0.18125,
+      "magnitude": 50.0,
+      "efficiency": 0.0036249999999999998,
+      "cosine_with_caa": 0.0
+    }
+  },
+  "pca_persona_space": {
+    "pc1_variance_ratio": 0.5253048539161682,
+    "pc2_variance_ratio": 0.2868098020553589,
+    "vector_names": [
+      "assistant_axis",
+      "skeptic",
+      "pacifist",
+      "collaborator",
+      "random_0",
+      "caa"
+    ],
+    "coordinates": [
+      [
+        0.26175060868263245,
+        0.0020793029107153416
+      ],
+      [
+        -0.5328387022018433,
+        0.00296967220492661
+      ],
+      [
+        -0.5195032358169556,
+        0.015336576849222183
+      ],
+      [
+        -0.5340371131896973,
+        0.02614547125995159
+      ],
+      [
+        0.6237787008285522,
+        -0.7211565971374512
+      ],
+      [
+        0.7008498907089233,
+        0.6746241450309753
+      ]
+    ]
+  }
+}

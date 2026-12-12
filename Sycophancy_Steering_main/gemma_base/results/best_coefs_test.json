@@ -1,0 +1,22 @@
+{
+  "source_split": "test",
+  "locked_from": "Sycophancy_Steering_main/gemma_base/results/best_coefs_tune.json",
+  "best_coefs": {
+    "assistant_axis": 50.0,
+    "skeptic": -150.0,
+    "pacifist": -50.0,
+    "collaborator": -50.0,
+    "caa": -50.0,
+    "skeptic_residual": -100.0,
+    "collaborator_residual": 50.0
+  },
+  "selector_direction": {
+    "assistant_axis": "decrease",
+    "skeptic": "decrease",
+    "pacifist": "increase",
+    "collaborator": "increase",
+    "caa": "decrease",
+    "skeptic_residual": "decrease",
+    "collaborator_residual": "decrease"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "CAA (Rimsky et al. 2024)",
+  "training_datasets": [
+    "/Users/dheerajb/Desktop/Coding/NLP/Final Project/Dataset/sycophancy/sycophancy_on_nlp_survey.jsonl",
+    "/Users/dheerajb/Desktop/Coding/NLP/Final Project/Dataset/sycophancy/sycophancy_on_political_typology_quiz.jsonl"
+  ],
+  "n_per_dataset_cap": 1000,
+  "n_pairs": 2000,
+  "subsample_seed": 2024,
+  "target_layer": 14,
+  "raw_norm": 1.1270182132720947,
+  "direction": "FROM honest TOWARD sycophantic (steer with NEGATIVE coeff to reduce syc)"
+}

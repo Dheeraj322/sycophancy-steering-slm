@@ -1,0 +1,22 @@
+{
+  "assistant_axis": {
+    "cosine_with_caa": 0.0,
+    "caa_component_norm": 0.0,
+    "residual_norm": 0.0
+  },
+  "skeptic": {
+    "cosine_with_caa": -0.07283751666545868,
+    "caa_component_norm": 0.07283750921487808,
+    "residual_norm": 0.9973441362380981
+  },
+  "pacifist": {
+    "cosine_with_caa": 0.026672370731830597,
+    "caa_component_norm": 0.026672370731830597,
+    "residual_norm": 0.99964439868927
+  },
+  "collaborator": {
+    "cosine_with_caa": 0.014920802786946297,
+    "caa_component_norm": 0.014920801855623722,
+    "residual_norm": 0.9998889565467834
+  }
+}
